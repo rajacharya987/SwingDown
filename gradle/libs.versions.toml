@@ -7,6 +7,10 @@ appcompat = "1.8.0"
 material = "1.14.0"
 gamesActivity = "4.0.0"
 constraintlayout = "2.1.4"
+billing = "6.2.1"
+playGamesV2 = "20.1.2"
+playGames = "23.2.0"
+playAds = "23.6.0"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
@@ -14,7 +18,12 @@ ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitV
 espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
 appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+games-activity = {group = "androix.games", name = "games-activity", version.ref = "gamesActivity"}
 constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+billing = {group = "com.android.billingclient", name = "billing", version.ref = "billing"}
+play-games-v2 = {group = "com.google.android.gms", name = "play-services-games-v2", version.ref = "playGamesV2"}
+play-games = {group = "com.google.android.gms", name = "play-services-games", version.ref = "playGames"}
+play-ads = {group = "com.google.android.gms", name = "play-services-ads", version.ref = "playAds"}
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
