@@ -19,3 +19,19 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+-keep class com.google.androidgamesdk.** { *; }
+-keep class com.wiperspace.swingdown.** { *; }
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
+-keepclassmembers class com.wiperspace.swingdown.MainActivity {
+    public static void playSfx(int);
+    public void saveCloud(byte[]);
+    public void loadCloud();
+    public void signInPlayGames();
+    public static void nativeOnCloudBlob(byte[]);
+    public static void nativeOnSignedIn(boolean);
+}
+-dontwarn com.google.androidgamesdk.**
+-keep class com.google.android.gms.games.** { *; }
